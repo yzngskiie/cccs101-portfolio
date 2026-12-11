@@ -116,54 +116,68 @@
             </p>
         </article>
 
-        <!-- Artifact 2 -->
-        <article class="card">
-            <h3>2. CSPC Academic Standing and Latin Honors Eligibility Checker</h3>
+<!-- Artifact 2 -->
+<article class="card">
+    <h3>2. CSPC Academic Standing and Latin Honors Eligibility Checker</h3>
 
-            <p class="artifact-meta">
-            <strong>Source Activity:</strong> Problem Set 2 |
-            <strong>Type of Work:</strong> Algorithm and Pseudocode |
-            <strong>Skills Shown:</strong> Conditional Logic, Decision-Making, and Algorithm    Design
-            </p>
+    <p class="artifact-meta">
+        <strong>Source Activity:</strong> Problem Set 2 |
+        <strong>Type of Work:</strong> Algorithm, Pseudocode, and Flowchart |
+        <strong>Skills Shown:</strong> Conditional Logic, Decision-Making, and Algorithm Design
+    </p>
 
-            <p>
-                This activity determines a student's academic standing and
-                possible Latin honors eligibility based on GWA, failing
-                grades, and disciplinary violations.
-            </p>
+    <p>
+        This activity demonstrates how a student's academic standing
+        and Latin honors eligibility can be determined using the
+        General Weighted Average (GWA), failing grades, and disciplinary
+        violations.
+    </p>
 
-            <h4>Algorithm / Pseudocode</h4>
+    <h4>Evidence: Academic Standing Flowchart</h4>
+    <figure>
+        <img
+            src="assets/images/cspc-academic-standing-flowchart.png"
+            alt="Flowchart showing the academic standing and Latin honors decision process based on GWA, failing grades, and disciplinary violations."
+            width="768"
+            height="1024"
+        >
+        <figcaption>
+            Original flowchart from Problem Set 2 showing the decision
+            process for academic standing and Latin honors eligibility.
+        </figcaption>
+    </figure>
 
-            <pre><code>BEGIN
+    <h4>Evidence: Pseudocode</h4>
+    <pre><code>BEGIN
     INPUT NAME
     INPUT GWA
     INPUT TCRED_UNITS
     INPUT failing_count
     INPUT has_violation
 
-    IF GWA > 3.00 OR failing_count > 0 THEN
+    IF GWA &gt; 3.00 OR failing_count &gt; 0 THEN
         standing = "Disqualified / Non-Graduating"
         honor = "None"
     ELSE
         IF has_violation == TRUE THEN
-            IF GWA <= 3.00 THEN
+            IF GWA &lt;= 3.00 THEN
                 standing = "Regular Graduation"
                 honor = "None"
             ENDIF
         ELSE
-            IF GWA >= 1.00 AND GWA <= 1.20 THEN
+            IF GWA &gt;= 1.00 AND GWA &lt;= 1.20 THEN
                 standing = "Graduating"
                 honor = "Summa Cum Laude"
-            ELSE IF GWA >= 1.21 AND GWA <= 1.45 THEN
+            ELSE IF GWA &gt;= 1.21 AND GWA &lt;= 1.45 THEN
                 standing = "Graduating"
                 honor = "Magna Cum Laude"
-            ELSE IF GWA >= 1.46 AND GWA <= 1.75 THEN
+            ELSE IF GWA &gt;= 1.46 AND GWA &lt;= 1.75 THEN
                 standing = "Graduating"
                 honor = "Cum Laude"
-            ELSE IF GWA >= 1.76 AND GWA <= 2.00 THEN
+            ELSE IF GWA &gt;= 1.76 AND GWA &lt;= 2.00 THEN
                 standing = "Academic Distinction"
                 honor = "None"
-            ELSE IF GWA >= 2.01 AND GWA <= 3.00 THEN
+            ELSE IF GWA &gt;= 2.01 AND GWA &lt;= 3.00 THEN
                 standing = "Regular Graduation"
                 honor = "None"
             ENDIF
@@ -176,21 +190,22 @@
     DISPLAY honor
 END</code></pre>
 
-            <h4>What I Did</h4>
-            <p>
-                I identified the necessary inputs and conditions, then
-                organized the eligibility rules into pseudocode using
-                conditional statements.
-            </p>
+    <h4>What I Did</h4>
+    <p>
+        I developed an algorithm that evaluates a student's academic
+        standing and possible Latin honors based on the GWA, number
+        of failing grades, and disciplinary violations. I used
+        conditional statements to determine the appropriate result
+        and created a flowchart to illustrate the decision-making process.
+    </p>
 
-            <h4>What I Learned</h4>
-            <p>
-                I learned how conditional statements can evaluate different
-                situations and produce an appropriate result based on
-                given information.
-            </p>
-        </article>
-    </section>
+    <h4>What I Learned</h4>
+    <p>
+        I learned how nested conditional statements can be used to
+        evaluate multiple requirements and how a flowchart makes
+        an algorithm easier to understand.
+    </p>
+</article>
 
     <!-- SYSTEMS CLI -->
     <section class="project-group" id="systems-cli">
@@ -355,26 +370,38 @@ else:
                 in suspicious messages can be identified using Python.
             </p>
 
-            <h4>What I Did</h4>
-            <p>
-                I created a Python program that checks a sample
-                suspicious message for common warning signs,
-                such as urgent language and requests to click links.
-            </p>
+            <h4>Evidence: Python Code</h4>
+            <pre><code>message = """
+                URGENT: Verify your account immediately.
+                Click this link to review your account.
+                """
 
-            <h4>What I Learned</h4>
-            <p>
-                I learned to be careful when receiving unexpected
-                messages and to verify requests through official
-                channels before clicking links or sharing information.
-            </p>
+            warning_signs = [
+                "urgent",
+                "immediately",
+                "click this link",
+                "verify your account"
+            ]
 
-            <p>
-                <strong>Important:</strong> This is a basic learning
-                demonstration, not a reliable phishing detection system.
-            </p>
-        </article>
+message_lower = message.lower()
 
+print("Phishing Awareness Checker")
+print("--------------------------")
+
+for sign in warning_signs:
+    if sign in message_lower:
+        print("Warning sign detected:", sign)
+
+print("Reminder: Verify suspicious messages through official channels.")</code></pre>
+
+<h4>Sample Output</h4>
+<pre><code>Phishing Awareness Checker
+--------------------------
+Warning sign detected: urgent
+Warning sign detected: immediately
+Warning sign detected: click this link
+Warning sign detected: verify your account
+Reminder: Verify suspicious messages through official channels.</code></pre>
 </main>
 
 <footer class="site-footer">
