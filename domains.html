@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
 <a class="skip-link" href="#main-content">Skip to main content</a>
 
 <header class="site-header">
@@ -15,73 +16,223 @@
         <a href="index.html">CCCS 101 Portfolio</a>
     </div>
 
-<nav class="main-nav" aria-label="Main Navigation">
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
-        <li><a href="reflections.html">Reflections</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
-
+    <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
+            <li><a href="reflections.html">Reflections</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
 </header>
 
 <main id="main-content" class="container">
 
     <section class="hero-section">
-        <h1>Computing Domains</h1>
-        <p class="subtitle">Explore the different fields and areas of Computer Science.</p>
+        <h1>Computing in Different Fields</h1>
+        <p class="subtitle">
+            Discover how computing helps solve problems in healthcare,
+            disaster response, and education.
+        </p>
     </section>
 
-    <section class="project-group">
-        <h2>1. Software Development</h2>
+    <!-- C1: Applied Fields -->
+    <section id="applied-fields" class="project-group">
+        <h2>1. Applied Fields Outside Computing</h2>
+
         <article class="card">
-            <h3>What is Software Development?</h3>
-            <p>Software development is the process of designing, creating, testing, and maintaining computer programs and applications.</p>
-            <p><strong>Examples:</strong> Mobile applications, websites, and desktop software.</p>
+            <h3>Healthcare</h3>
+
+            <h4>What Computing Does</h4>
+            <p>
+                Computing helps healthcare workers manage patient records,
+                organize medical information, schedule appointments, and
+                support the use of medical equipment. Digital systems can
+                also help doctors access information needed for patient care.
+            </p>
+
+            <h4>Why It Matters Here</h4>
+            <p>
+                Computing matters in healthcare because accurate and organized
+                information helps medical professionals provide better
+                services. It can also make record management faster and
+                improve communication between healthcare workers.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Disaster Response</h3>
+
+            <h4>What Computing Does</h4>
+            <p>
+                Computing helps collect weather information, monitor possible
+                hazards, create digital maps, and share emergency announcements.
+                Information systems can help authorities organize reports
+                and coordinate disaster response activities.
+            </p>
+
+            <h4>Why It Matters Here</h4>
+            <p>
+                Computing is important in disaster response because timely
+                information helps communities prepare for emergencies.
+                Digital alerts and organized information can help people
+                understand possible risks and make safer decisions.
+            </p>
         </article>
     </section>
 
-    <section class="project-group">
-        <h2>2. Cybersecurity</h2>
+    <!-- C2: Emerging Technology -->
+    <section id="emerging-tech" class="project-group">
+        <h2>2. Emerging Technology: Internet of Things (IoT)</h2>
+
         <article class="card">
-            <h3>What is Cybersecurity?</h3>
-            <p>Cybersecurity focuses on protecting computers, networks, systems, and data from digital threats and unauthorized access.</p>
-            <p><strong>Examples:</strong> Password protection, data privacy, and network security.</p>
+            <h3>What Is the Internet of Things?</h3>
+            <p>
+                The Internet of Things (IoT) refers to physical devices
+                connected to the internet that can collect and exchange data.
+                Examples include smart watches, environmental sensors, and
+                connected home devices. These devices can send information
+                to applications or systems that help people monitor conditions.
+                IoT can make everyday activities more convenient and help
+                organizations make decisions using collected data.
+            </p>
         </article>
     </section>
 
+    <!-- C3: Benefits and Risks Table -->
     <section class="project-group">
-        <h2>3. Artificial Intelligence</h2>
+        <h2>3. Benefits and Risks of IoT</h2>
+
+        <div
+            class="table-scroll"
+            tabindex="0"
+            role="region"
+            aria-labelledby="iot-table-caption"
+            style="overflow-x: auto;"
+        >
+            <table>
+                <caption id="iot-table-caption">
+                    Benefits and Risks of Using Internet of Things Technology
+                </caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Aspect</th>
+                        <th scope="col">Explanation</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">Benefit</th>
+                        <td>
+                            IoT devices can collect information automatically
+                            and help people monitor conditions, such as
+                            temperature, location, and environmental changes.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Risk</th>
+                        <td>
+                            Connected devices may expose personal information
+                            or become targets of cyberattacks when they are
+                            not properly secured.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- C4: Local Needs -->
+    <section id="local-needs" class="project-group">
+        <h2>4. Local Technology Need: CSPC</h2>
+
         <article class="card">
-            <h3>What is Artificial Intelligence?</h3>
-            <p>Artificial Intelligence (AI) is a field of computing that develops systems capable of performing tasks that usually require human intelligence.</p>
-            <p><strong>Examples:</strong> Chatbots, voice assistants, and recommendation systems.</p>
+            <h3>The Need</h3>
+            <p>
+                Students need an organized and accessible way to receive
+                important school announcements, academic reminders, and
+                information about school activities.
+            </p>
+
+            <h3>Who Is Affected</h3>
+            <p>
+                Students, teachers, and school staff may be affected when
+                important information is difficult to find or scattered
+                across different communication channels.
+            </p>
+
+            <h3>A Computing Solution</h3>
+            <p>
+                A proposed Student Information and Announcement Portal
+                could provide one place where students can view school
+                announcements, academic reminders, activity schedules,
+                and important links. It could also provide a way to submit
+                general questions or concerns.
+            </p>
+
+            <h3>A Risk to Manage</h3>
+            <p>
+                The portal must protect student information and prevent
+                unauthorized access. Only authorized staff should be able
+                to publish official announcements, and personal information
+                should be collected only when necessary.
+            </p>
         </article>
     </section>
 
-    <section class="project-group">
-        <h2>4. Data Science</h2>
-        <article class="card">
-            <h3>What is Data Science?</h3>
-            <p>Data Science involves collecting, organizing, analyzing, and interpreting data to discover useful information and support decisions.</p>
-            <p><strong>Examples:</strong> Data visualization, statistical analysis, and prediction.</p>
-        </article>
-    </section>
+    <!-- C5: Sources -->
+    <aside class="project-group">
+        <h2>5. Sources and Further Reading</h2>
 
-    <section class="project-group">
-        <h2>Sources</h2>
         <article class="card">
             <ul>
-                <li><a href="https://www.ibm.com/think/topics/software-development" target="_blank" rel="noopener noreferrer">IBM - Software Development</a></li>
-                <li><a href="https://www.cisa.gov/topics/cybersecurity-best-practices" target="_blank" rel="noopener noreferrer">CISA - Cybersecurity</a></li>
-                <li><a href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener noreferrer">IBM - Artificial Intelligence</a></li>
-                <li><a href="https://www.ibm.com/think/topics/data-science" target="_blank" rel="noopener noreferrer">IBM - Data Science</a></li>
+                <li>
+                    <a
+                        href="https://cspc.edu.ph/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <cite>Camarines Sur Polytechnic Colleges Official Website</cite>
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="https://www.who.int/health-topics/digital-health"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <cite>World Health Organization – Digital Health</cite>
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="https://www.ibm.com/think/topics/internet-of-things"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <cite>IBM – What Is the Internet of Things (IoT)?</cite>
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="https://www.ready.gov/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <cite>Ready.gov – Emergency Preparedness</cite>
+                    </a>
+                </li>
             </ul>
         </article>
-    </section>
+    </aside>
 
 </main>
 
@@ -89,8 +240,6 @@
     <p>&copy; 2026 Kian Espalmado | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
     <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
 </footer>
+
 </body>
 </html>
-
-
-
