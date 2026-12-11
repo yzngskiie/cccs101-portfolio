@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!--
+        CCCS 101: Introduction to Computing
+        Lesson      : Web E-Portfolio Development, Quality Assurance, and Project Defense
+        Section     : 2. Information Architecture: Planning the Six-Page Site
+                      3. Curating Artifacts: Selection, Preparation, and the Artifact Card
+                      4. Writing Reflective Narratives
+                      5. Domain Exploration Pages: Applied Fields, Emerging Technology, and Local Needs
+                      7. Accessibility Audit: Testing Against WCAG 2.2
+        File        : components_demo.html
+        Description : One page that combines every HTML example from the e-portfolio
+                      lesson: skip link, six-link navigation, artifact cards with a
+                      figure and pseudocode, a reflection, a domain card, an
+                      accessible table, and a sources list.
+        Note        : Press Tab once after the page loads to see the skip link. The
+                      six navigation links point to the pages of your own
+                      e-portfolio, so they show Not Found here.
+        How to open : double-click the file, or right-click it in VS Code and
+                      choose Open with Live Server.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects | My E-Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- ===== Lesson code starts here ===== -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<!-- ===== Lesson code ends here ===== -->
+
+<header class="site-header">
+    <div class="logo">
+        <a href="components_demo.html">CCCS 101 Portfolio</a>
+    </div>
+<!-- ===== Lesson code starts here ===== -->
+<nav class="main-nav" aria-label="Main Navigation">
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+        <li><a href="domains.html">Domains</a></li>
+        <li><a href="reflections.html">Reflections</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+<!-- ===== Lesson code ends here ===== -->
+</header>
+
+<!-- ===== Lesson code starts here ===== -->
+
+<main id="main-content" class="container">
+
+    <section class="hero-section">
+        <h1>My Projects</h1>
+        <p class="subtitle">A collection of my school activities, projects, and learning experiences.</p>
+    </section>
+
+    <section class="project-group">
+        <h2>Programming Projects</h2>
+
+        <article class="card">
+            <h3>Python Expense Tracker</h3>
+            <p>A Python-based project designed to record and manage personal expenses. It helps users organize their records and monitor their spending.</p>
+            <p><strong>Status:</strong> Completed / In Progress</p>
+        </article>
+
+        <article class="card">
+            <h3>Web-Based E-Portfolio</h3>
+            <p>This project showcases my background, school projects, computing knowledge, and learning experiences using HTML and CSS.</p>
+            <p><strong>Status:</strong> In Progress</p>
+        </article>
+    </section>
+
+    <section class="project-group">
+        <h2>Other School Activities</h2>
+
+        <article class="card">
+            <h3>School Activity 1</h3>
+            <p>Additional school activity will be added here once the available materials have been reviewed.</p>
+        </article>
+
+        <article class="card">
+            <h3>School Activity 2</h3>
+            <p>Additional school activity will be added here once the available materials have been reviewed.</p>
+        </article>
+    </section>
+
+    <section class="project-group">
+        <h2>Other Learning Outputs</h2>
+
+        <article class="card">
+            <h3>Learning Output 1</h3>
+            <p>More learning outputs will be added after reviewing your submitted files.</p>
+        </article>
+
+        <article class="card">
+            <h3>Learning Output 2</h3>
+            <p>More learning outputs will be added after reviewing your submitted files.</p>
+        </article>
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+</footer>
+</body>
+</html>
+
+
