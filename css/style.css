@@ -184,15 +184,15 @@ img {
 }
 
 /* Section Headings */
-.project-group {
-    margin-bottom: 2.5rem;
-}
-
 .section-title,
 .project-group > h2 {
     font-size: 1.5rem;
     color: var(--color-dark);
     margin-bottom: 1rem;
+}
+
+.project-group {
+    margin-bottom: 2.5rem;
 }
 
 .project-group .card {
@@ -379,14 +379,14 @@ textarea {
 }
 
 textarea {
-    width: 100%;
-    padding: 0.75rem;
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius);
-    font: inherit;
-    color: var(--color-text);
-    background-color: var(--color-surface);
     resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    border-color: var(--color-focus);
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
 }
 
 form button {
@@ -437,6 +437,17 @@ form button:hover {
 
     .subtitle {
         font-size: 1rem;
+    }
+
+    .profile-layout {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .profile-image {
+        width: 100%;
+        max-width: 220px;
+        margin: 0 auto 1rem;
     }
 }
 
@@ -490,6 +501,7 @@ form button:hover {
         transform: none;
     }
 }
+
 /* About Page - Flexbox Profile Layout */
 .profile-layout {
     display: flex;
@@ -509,18 +521,4 @@ form button:hover {
 .profile-content {
     flex: 1;
     min-width: 0;
-}
-
-/* Mobile Profile Layout */
-@media (max-width: 768px) {
-    .profile-layout {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .profile-image {
-        width: 100%;
-        max-width: 220px;
-        margin: 0 auto 1rem;
-    }
 }
