@@ -232,18 +232,22 @@ dd {
 /* E4: Skip Link */
 .skip-link {
     position: absolute;
-    top: -4rem;
+    top: -100px;
     left: 1rem;
-    z-index: 10;
-    padding: 0.5rem 1rem;
+    z-index: 1000;
+    padding: 0.75rem 1rem;
     background-color: var(--color-primary);
     color: var(--color-surface);
+    border: 2px solid var(--color-surface);
     border-radius: var(--radius);
     font-weight: 600;
+    text-decoration: none;
 }
 
-.skip-link:focus-visible {
+.skip-link:focus {
     top: 1rem;
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
 }
 
 /* E4: Keyboard Focus */
@@ -284,20 +288,32 @@ figcaption {
 
 /* E3: Code Blocks */
 pre {
+    display: block;
+    width: 100%;
     max-width: 100%;
     margin-bottom: 1rem;
     padding: 1rem;
     background-color: var(--color-dark);
     color: #e2e8f0;
     border-radius: var(--radius);
-    overflow-x: auto;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    white-space: pre;
     font-size: 0.85rem;
     line-height: 1.5;
+    -webkit-overflow-scrolling: touch;
+}
+
+pre code {
+    display: inline-block;
+    min-width: max-content;
+    white-space: pre;
+    overflow-wrap: normal;
+    word-break: normal;
 }
 
 code {
     font-family: Consolas, "Courier New", monospace;
-    overflow-wrap: anywhere;
 }
 
 /* E3: Tables */
@@ -521,4 +537,10 @@ form button:hover {
 .profile-content {
     flex: 1;
     min-width: 0;
+}
+
+/* Skip Link Target Focus */
+#main-content:focus {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 4px;
 }
