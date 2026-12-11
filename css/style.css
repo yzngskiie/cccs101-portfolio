@@ -1,3 +1,18 @@
+/* 0. Design Tokens: name each color and size once, then reuse it with var() */
+:root {
+    --color-primary: #1e3a8a;
+    --color-primary-hover: #1e40af;
+    --color-dark: #0f172a;
+    --color-text: #1e293b;
+    --color-muted: #475569;
+    --color-subtle: #64748b;
+    --color-border: #e2e8f0;
+    --color-surface: #ffffff;
+    --color-page: #f8fafc;
+    --color-tint: #eff6ff;
+    --color-focus: #93c5fd;
+    --radius: 8px;
+}
 /* ========================================================================
    CCCS 101: Introduction to Computing
    Lesson      : Web Development Fundamentals: Tools, HTML5 Semantics, and CSS Layouts
@@ -199,7 +214,6 @@ body {
     }
 }
 
-
 /* ========================================================================
    CCCS 101: Introduction to Computing
    Lesson      : Web E-Portfolio Development, Quality Assurance, and Project Defense
@@ -214,22 +228,6 @@ body {
                  order (0, then 13 to 19). Load it after lab4-base.css. In
                  your own site these rules go at the end of css/style.css.
    ======================================================================== */
-
-/* 0. Design Tokens: name each color and size once, then reuse it with var() */
-:root {
-    --color-primary: #1e3a8a;
-    --color-primary-hover: #1e40af;
-    --color-dark: #0f172a;
-    --color-text: #1e293b;
-    --color-muted: #475569;
-    --color-subtle: #64748b;
-    --color-border: #e2e8f0;
-    --color-surface: #ffffff;
-    --color-page: #f8fafc;
-    --color-tint: #eff6ff;
-    --color-focus: #93c5fd;
-    --radius: 8px;
-}
 
 /* Token example from the lesson: the logo color now comes from var(--color-primary) */
 .logo a {
@@ -381,3 +379,11 @@ thead th {
     }
 }
 
+.profile-image {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+}

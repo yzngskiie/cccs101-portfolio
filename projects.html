@@ -3,39 +3,19 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <!--
-        CCCS 101: Introduction to Computing
-        Lesson      : Web E-Portfolio Development, Quality Assurance, and Project Defense
-        Section     : 2. Information Architecture: Planning the Six-Page Site
-                      3. Curating Artifacts: Selection, Preparation, and the Artifact Card
-                      4. Writing Reflective Narratives
-                      5. Domain Exploration Pages: Applied Fields, Emerging Technology, and Local Needs
-                      7. Accessibility Audit: Testing Against WCAG 2.2
-        File        : components_demo.html
-        Description : One page that combines every HTML example from the e-portfolio
-                      lesson: skip link, six-link navigation, artifact cards with a
-                      figure and pseudocode, a reflection, a domain card, an
-                      accessible table, and a sources list.
-        Note        : Press Tab once after the page loads to see the skip link. The
-                      six navigation links point to the pages of your own
-                      e-portfolio, so they show Not Found here.
-        How to open : double-click the file, or right-click it in VS Code and
-                      choose Open with Live Server.
-    -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Projects | My E-Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<!-- ===== Lesson code starts here ===== -->
+
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<!-- ===== Lesson code ends here ===== -->
 
 <header class="site-header">
     <div class="logo">
-        <a href="components_demo.html">CCCS 101 Portfolio</a>
+        <a href="index.html">CCCS 101 Portfolio</a>
     </div>
-<!-- ===== Lesson code starts here ===== -->
+
 <nav class="main-nav" aria-label="Main Navigation">
     <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
@@ -46,67 +26,173 @@
         <li><a href="contact.html">Contact</a></li>
     </ul>
 </nav>
-<!-- ===== Lesson code ends here ===== -->
+
 </header>
 
-<!-- ===== Lesson code starts here ===== -->
 
 <main id="main-content" class="container">
 
     <section class="hero-section">
         <h1>My Projects</h1>
-        <p class="subtitle">A collection of my school activities, projects, and learning experiences.</p>
+        <p class="subtitle">A collection of my computational thinking activities, technical outputs, and cybersecurity learning experiences.</p>
     </section>
 
-    <section class="project-group">
-        <h2>Programming Projects</h2>
+    <!-- COMPUTATIONAL THINKING -->
+    <section class="project-group" id="computational-thinking">
+        <h2>Computational Thinking</h2>
 
+        <!-- Artifact 1 -->
         <article class="card">
-            <h3>Python Expense Tracker</h3>
-            <p>A Python-based project designed to record and manage personal expenses. It helps users organize their records and monitor their spending.</p>
-            <p><strong>Status:</strong> Completed / In Progress</p>
+            <h3>1. Municipal Smart Water Tariff Billing System</h3>
+
+            <p class="artifact-meta">
+                <strong>Activity:</strong> Problem Set 1 |
+                <strong>Type:</strong> Flowchart and Decomposition
+            </p>
+
+            <p>
+                This activity focuses on calculating a customer's water bill
+                based on water consumption, billing tiers, and senior citizen
+                discounts.
+            </p>
+
+            <figure>
+                <img
+                    src="assets/images/water-tariff-flowchart.png"
+                    alt="Flowchart of the Municipal Smart Water Tariff Billing System"
+                    width="800"
+                    height="1000"
+                >
+                <figcaption>
+                    Flowchart showing the steps and decisions used to
+                    calculate the final water bill.
+                </figcaption>
+            </figure>
+<section>
+    <h3>Water Tariff Flowchart Explanation</h3>
+
+    <h4>Input</h4>
+    <p>
+        The system asks for the customer's water consumption
+        in cubic meters and whether the account holder is a
+        registered senior citizen.
+    </p>
+
+    <h4>Process</h4>
+    <p>
+        The system calculates the water bill using a base fee
+        of ₱120, applicable tariff rates, and a ₱32
+        environmental surcharge.
+    </p>
+
+    <h4>Decision</h4>
+    <p>
+        The system checks the water consumption to determine
+        the applicable tariff tiers. It also checks if the
+        customer is a senior citizen. If yes, a 5% discount
+        is applied to the consumption bill.
+    </p>
+
+    <h4>Output</h4>
+    <p>
+        The system displays the volumetric charge, consumption
+        bill, senior citizen discount, and final water bill.
+    </p>
+</section>
+            <h4>What I Did</h4>
+            <p>
+                I decomposed the water billing problem into smaller steps,
+                identified the variables, and created a flowchart showing
+                the billing process and its conditions.
+            </p>
+
+            <h4>What I Learned</h4>
+            <p>
+                I learned how to break down a problem into smaller parts
+                and use decision-making structures to solve a programming
+                problem.
+            </p>
         </article>
 
+        <!-- Artifact 2 -->
         <article class="card">
-            <h3>Web-Based E-Portfolio</h3>
-            <p>This project showcases my background, school projects, computing knowledge, and learning experiences using HTML and CSS.</p>
-            <p><strong>Status:</strong> In Progress</p>
-        </article>
-    </section>
+            <h3>2. CSPC Academic Standing and Latin Honors Eligibility Checker</h3>
 
-    <section class="project-group">
-        <h2>Other School Activities</h2>
+            <p class="artifact-meta">
+                <strong>Activity:</strong> Problem Set 2 |
+                <strong>Type:</strong> Algorithm and Pseudocode
+            </p>
 
-        <article class="card">
-            <h3>School Activity 1</h3>
-            <p>Additional school activity will be added here once the available materials have been reviewed.</p>
-        </article>
+            <p>
+                This activity determines a student's academic standing and
+                possible Latin honors eligibility based on GWA, failing
+                grades, and disciplinary violations.
+            </p>
 
-        <article class="card">
-            <h3>School Activity 2</h3>
-            <p>Additional school activity will be added here once the available materials have been reviewed.</p>
-        </article>
-    </section>
+            <h4>Algorithm / Pseudocode</h4>
 
-    <section class="project-group">
-        <h2>Other Learning Outputs</h2>
+            <pre><code>BEGIN
+    INPUT NAME
+    INPUT GWA
+    INPUT TCRED_UNITS
+    INPUT failing_count
+    INPUT has_violation
 
-        <article class="card">
-            <h3>Learning Output 1</h3>
-            <p>More learning outputs will be added after reviewing your submitted files.</p>
-        </article>
+    IF GWA > 3.00 OR failing_count > 0 THEN
+        standing = "Disqualified / Non-Graduating"
+        honor = "None"
+    ELSE
+        IF has_violation == TRUE THEN
+            IF GWA <= 3.00 THEN
+                standing = "Regular Graduation"
+                honor = "None"
+            ENDIF
+        ELSE
+            IF GWA >= 1.00 AND GWA <= 1.20 THEN
+                standing = "Graduating"
+                honor = "Summa Cum Laude"
+            ELSE IF GWA >= 1.21 AND GWA <= 1.45 THEN
+                standing = "Graduating"
+                honor = "Magna Cum Laude"
+            ELSE IF GWA >= 1.46 AND GWA <= 1.75 THEN
+                standing = "Graduating"
+                honor = "Cum Laude"
+            ELSE IF GWA >= 1.76 AND GWA <= 2.00 THEN
+                standing = "Academic Distinction"
+                honor = "None"
+            ELSE IF GWA >= 2.01 AND GWA <= 3.00 THEN
+                standing = "Regular Graduation"
+                honor = "None"
+            ENDIF
+        ENDIF
+    ENDIF
 
-        <article class="card">
-            <h3>Learning Output 2</h3>
-            <p>More learning outputs will be added after reviewing your submitted files.</p>
+    DISPLAY NAME
+    DISPLAY GWA
+    DISPLAY standing
+    DISPLAY honor
+END</code></pre>
+
+            <h4>What I Did</h4>
+            <p>
+                I identified the necessary inputs and conditions, then
+                organized the eligibility rules into pseudocode using
+                conditional statements.
+            </p>
+
+            <h4>What I Learned</h4>
+            <p>
+                I learned how conditional statements can evaluate different
+                situations and produce an appropriate result based on
+                given information.
+            </p>
         </article>
     </section>
 
 </main>
 
-
 <footer class="site-footer">
-    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+    <p>&copy; 2026 Kian Espalmado | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
     <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
 </footer>
 </body>

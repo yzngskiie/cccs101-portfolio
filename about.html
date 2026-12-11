@@ -2,39 +2,18 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <!--
-        CCCS 101: Introduction to Computing
-        Lesson      : Web E-Portfolio Development, Quality Assurance, and Project Defense
-        Section     : 2. Information Architecture: Planning the Six-Page Site
-                      3. Curating Artifacts: Selection, Preparation, and the Artifact Card
-                      4. Writing Reflective Narratives
-                      5. Domain Exploration Pages: Applied Fields, Emerging Technology, and Local Needs
-                      7. Accessibility Audit: Testing Against WCAG 2.2
-        File        : components_demo.html
-        Description : One page that combines every HTML example from the e-portfolio
-                      lesson: skip link, six-link navigation, artifact cards with a
-                      figure and pseudocode, a reflection, a domain card, an
-                      accessible table, and a sources list.
-        Note        : Press Tab once after the page loads to see the skip link. The
-                      six navigation links point to the pages of your own
-                      e-portfolio, so they show Not Found here.
-        How to open : double-click the file, or right-click it in VS Code and
-                      choose Open with Live Server.
-    -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me | My E-Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<!-- ===== Lesson code starts here ===== -->
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<!-- ===== Lesson code ends here ===== -->
 
 <header class="site-header">
     <div class="logo">
-        <a href="components_demo.html">CCCS 101 Portfolio</a>
+        <a href="index.html">CCCS 101 Portfolio</a>
     </div>
-<!-- ===== Lesson code starts here ===== -->
+
 <nav class="main-nav" aria-label="Main Navigation">
     <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
@@ -45,10 +24,8 @@
         <li><a href="contact.html">Contact</a></li>
     </ul>
 </nav>
-<!-- ===== Lesson code ends here ===== -->
-</header>
 
-<!-- ===== Lesson code starts here ===== -->
+</header>
 
 <main id="main-content" class="container">
 
@@ -59,31 +36,78 @@
 
     <section class="project-group">
         <h2>Personal Introduction</h2>
+
         <article class="card">
+            <img
+                src="assets/images/profile.jpg"
+                alt="My profile photo"
+                width="300"
+                height="300"
+                class="profile-image"
+            >
+
             <h3>Who Am I?</h3>
-            <p>Hello! My name is Kian E Espalamado. I am a college student taking Bachelor of Science in Computer Science.</p>
+            <p>Hello! My name is Kian E Espalmado. I am a college student taking Bachelor of Science in Computer Science.</p>
             <p>I am currently learning about programming, web development, and computer technology. I created this e-portfolio to showcase my learning experiences, projects, and skills.</p>
         </article>
     </section>
 
     <section class="project-group">
+        <h2>Personal Information</h2>
+
+        <article class="card">
+            <dl>
+                <dt>Program - Bachelor of Science in Computer Science </dt>
+            
+                <dt>Year Level - First Year </dt>
+                
+                <dt>Hometown - Bula, Camarines Sur </dt>
+
+                <dt>Interests - Programming, web development, and technology </dt>
+                
+            </dl>
+        </article>
+    </section>
+
+    <section class="project-group">
         <h2>My Interests</h2>
+
         <article class="card">
             <p>My interests include learning new technologies, exploring programming, solving problems, and improving my computer skills.</p>
         </article>
     </section>
 
     <section class="project-group">
+        <h2>My Skills</h2>
+
+        <article class="card">
+            <ul>
+                <li>Basic Python Programming</li>
+                <li>HTML and CSS</li>
+                <li>Problem Solving</li>
+                <li>Basic Computer Troubleshooting</li>
+            </ul>
+        </article>
+    </section>
+
+    <section class="project-group">
         <h2>My Goals</h2>
+
         <article class="card">
             <p>My goal is to become a skilled computer science professional. I want to improve my programming knowledge, gain practical experience, and create useful technology projects in the future.</p>
         </article>
     </section>
 
+    <aside class="card">
+        <h2>Quick Facts and Goals</h2>
+        <p>I am a first-year Computer Science student who is interested in technology and programming.</p>
+        <p>My goal is to improve my coding skills, learn new technologies, and develop useful software projects.</p>
+    </aside>
+
 </main>
 
 <footer class="site-footer">
-    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+    <p>&copy; 2026 Kian Espalmado | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
     <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
 </footer>
 </body>
