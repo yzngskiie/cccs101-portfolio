@@ -199,29 +199,6 @@ img {
     justify-content: flex-start;
 }
 
-/* E8: About Profile Layout */
-.project-group .card:has(.profile-image) {
-    display: grid;
-    grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
-    align-items: center;
-    column-gap: 2rem;
-    row-gap: 0.5rem;
-}
-
-.project-group .card:has(.profile-image) .profile-image {
-    grid-column: 1;
-    grid-row: 1 / span 3;
-    width: 100%;
-    max-width: 260px;
-    height: auto;
-    border-radius: var(--radius);
-    object-fit: cover;
-}
-
-.project-group .card:has(.profile-image) > :not(.profile-image) {
-    grid-column: 2;
-}
-
 /* About Personal Information */
 dl {
     display: grid;
@@ -452,22 +429,6 @@ form button:hover {
     .card {
         flex: 1 1 100%;
         width: 100%;
-    }
-
-    .project-group .card:has(.profile-image) {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .project-group .card:has(.profile-image) .profile-image {
-        grid-column: 1;
-        grid-row: auto;
-        width: 100%;
-        max-width: 220px;
-        margin: 0 auto 1rem;
-    }
-
-    .project-group .card:has(.profile-image) > :not(.profile-image) {
-        grid-column: 1;
     }
 
     .hero-section h1 {
