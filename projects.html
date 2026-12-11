@@ -320,23 +320,26 @@ Hexadecimal: 19</code></pre>
         <h2>Networking and Security</h2>
 
         <!-- Artifact 5 -->
-        <article class="card">
-            <h3>5. Basic Password Strength Checker Using Python</h3>
+        
+<!-- Artifact 5 -->
+<article class="card">
+    <h3>5. Basic Password Strength Checker Using Python</h3>
 
-            <p class="artifact-meta">
-            <strong>Source Activity:</strong> Python Password Strength Checker Practice |
-            <strong>Type of Work:</strong> Python Programming |
-            <strong>Skills Shown:</strong> String Validation, Conditional Statements, and Logical Operators
-            </p>
+    <p class="artifact-meta">
+        <strong>Source Activity:</strong> Python Password Strength Checker Practice |
+        <strong>Type of Work:</strong> Python Programming |
+        <strong>Skills Shown:</strong> String Validation, Conditional Statements, and Logical Operators
+    </p>
 
-            <p>
-                This activity demonstrates how a Python program
-                checks a sample password based on its length and
-                character combinations.
-            </p>
+    <p>
+        This activity demonstrates how a Python program
+        checks a sample password based on its length and
+        character combinations.
+    </p>
 
-            <h4>Python Code</h4>
-            <pre><code>password = input("Enter a sample password: ")
+    <h4>Evidence: Python Code</h4>
+    <figure>
+        <pre><code>password = input("Enter a sample password: ")
 
 has_length = len(password) >= 8
 has_uppercase = any(char.isupper() for char in password)
@@ -352,50 +355,71 @@ if has_length and has_uppercase and has_lowercase and has_digit:
     print("Result: Meets the basic checks")
 else:
     print("Result: Does not meet all basic checks")</code></pre>
+        <figcaption>
+            Python code that checks a sample password's length
+            and character combinations using conditional logic.
+        </figcaption>
+    </figure>
 
-            <h4>What I Did</h4>
-            <p>
-                I created and tested a Python program using a sample
-                password to check its length and character types.
-            </p>
+    <h4>Evidence: Sample Output</h4>
+    <figure>
+        <pre><code>Enter a sample password: SamplePass8
+At least 8 characters: True
+Contains uppercase: True
+Contains lowercase: True
+Contains a number: True
+Result: Meets the basic checks</code></pre>
+        <figcaption>
+            Sample program output showing the results of the
+            basic password checks.
+        </figcaption>
+    </figure>
 
-            <h4>What I Learned</h4>
-            <p>
-                I learned that password security involves using
-                different character types and sufficient length.
-                I also learned how Python conditional statements
-                can evaluate basic security requirements.
-            </p>
-        </article>
-    </section>
+    <h4>What I Did</h4>
+    <p>
+        I created and tested a Python program using a sample
+        password to check its length and character types.
+    </p>
+
+    <h4>What I Learned</h4>
+    <p>
+        I learned that password security involves using
+        different character types and sufficient length.
+        I also learned how Python conditional statements
+        can evaluate basic security requirements.
+    </p>
+</article>
 
         <!-- Artifact 6 -->
-        <article class="card">
-            <h3>6. Phishing Awareness and Email Security</h3>
+        
+<!-- Artifact 6 -->
+<article class="card">
+    <h3>6. Phishing Awareness and Email Security</h3>
 
-            <p class="artifact-meta">
-            <strong>Source Activity:</strong> Phishing Awareness Practice |
-            <strong>Type of Work:</strong> Cybersecurity Analysis |
-            <strong>Skills Shown:</strong> Threat Identification, Email Analysis, and Cybersecurity Awareness
-            </p>
+    <p class="artifact-meta">
+        <strong>Source Activity:</strong> Phishing Awareness Practice |
+        <strong>Type of Work:</strong> Cybersecurity Analysis |
+        <strong>Skills Shown:</strong> Threat Identification, Email Analysis, and Cybersecurity Awareness
+    </p>
 
-            <p>
-                This activity demonstrates how common warning signs
-                in suspicious messages can be identified using Python.
-            </p>
+    <p>
+        This activity demonstrates how common warning signs
+        in suspicious messages can be identified using Python.
+    </p>
 
-            <h4>Evidence: Python Code</h4>
-            <pre><code>message = """
-                URGENT: Verify your account immediately.
-                Click this link to review your account.
-                """
+    <h4>Evidence: Python Code</h4>
+    <figure>
+        <pre><code>message = """
+URGENT: Verify your account immediately.
+Click this link to review your account.
+"""
 
-            warning_signs = [
-                "urgent",
-                "immediately",
-                "click this link",
-                "verify your account"
-            ]
+warning_signs = [
+    "urgent",
+    "immediately",
+    "click this link",
+    "verify your account"
+]
 
 message_lower = message.lower()
 
@@ -407,15 +431,43 @@ for sign in warning_signs:
         print("Warning sign detected:", sign)
 
 print("Reminder: Verify suspicious messages through official channels.")</code></pre>
+        <figcaption>
+            Python program that checks a sample message for
+            common phishing warning signs.
+        </figcaption>
+    </figure>
 
-<h4>Sample Output</h4>
-<pre><code>Phishing Awareness Checker
+    <h4>Evidence: Sample Output</h4>
+    <figure>
+        <pre><code>Phishing Awareness Checker
 --------------------------
 Warning sign detected: urgent
 Warning sign detected: immediately
 Warning sign detected: click this link
 Warning sign detected: verify your account
 Reminder: Verify suspicious messages through official channels.</code></pre>
+        <figcaption>
+            Sample output showing the warning signs detected
+            in the suspicious sample message.
+        </figcaption>
+    </figure>
+
+    <h4>What I Did</h4>
+    <p>
+        I created a Python program that checks a sample
+        message for common phishing warning signs, such as
+        urgent language and suspicious links.
+    </p>
+
+    <h4>What I Learned</h4>
+    <p>
+        I learned that suspicious messages may contain warning
+        signs such as urgent requests and unexpected links.
+        I also learned how Python string methods and conditional
+        statements can help identify these signs.
+    </p>
+</article>
+
 </main>
 
 <footer class="site-footer">
