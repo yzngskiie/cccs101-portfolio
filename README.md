@@ -41,6 +41,7 @@ cccs101-portfolio/
 
 ## Author
 
-KIAN E ESPALAMADO
+Kian Espalmado
+
 Bachelor of Science in Computer Science
 
