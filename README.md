@@ -52,3 +52,8 @@ https://github.com/yzngskiie/cccs101-portfolio
 
 **Live Website:**  
 https://yzngskiie.github.io/cccs101-portfolio/
+
+**YouTube Video Presentation:**  
+https://youtu.be/gjY_pVBgwNk
+
+
