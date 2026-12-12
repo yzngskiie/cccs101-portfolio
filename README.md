@@ -47,5 +47,8 @@ Bachelor of Science in Computer Science
 
 ## Project Links
 
-- **GitHub Repository:** https://github.com/yzngskiie/cccs101-portfolio
-- **Live Website:** https://yzngskiie.github.io/cccs101-portfolio/
+**GitHub Repository:**  
+https://github.com/yzngskiie/cccs101-portfolio
+
+**Live Website:**  
+https://yzngskiie.github.io/cccs101-portfolio/
