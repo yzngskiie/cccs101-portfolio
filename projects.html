@@ -38,11 +38,24 @@
         </p>
     </section>
 
+    <!-- TABLE OF CONTENTS -->
+    <nav class="card" aria-label="Projects table of contents">
+        <h2>Projects Table of Contents</h2>
+        <ol>
+            <li><a href="#water-tariff">Municipal Smart Water Tariff Billing System</a></li>
+            <li><a href="#academic-standing">CSPC Academic Standing and Latin Honors Eligibility Checker</a></li>
+            <li><a href="#git-version-control">Git Version Control and Command-Line Operations</a></li>
+            <li><a href="#number-conversion">Number System Conversion Using Python</a></li>
+            <li><a href="#password-checker">Basic Password Strength Checker Using Python</a></li>
+            <li><a href="#phishing-awareness">Phishing Awareness and Email Security</a></li>
+        </ol>
+    </nav>
+
     <!-- COMPUTATIONAL THINKING -->
     <section class="project-group" id="computational-thinking">
         <h2>Computational Thinking</h2>
 
-        <article class="card">
+        <article class="card" id="water-tariff">
             <h3>1. Municipal Smart Water Tariff Billing System</h3>
 
             <p class="artifact-meta">
@@ -115,12 +128,12 @@
             </p>
         </article>
 
-        <article class="card">
+        <article class="card" id="academic-standing">
             <h3>2. CSPC Academic Standing and Latin Honors Eligibility Checker</h3>
 
             <p class="artifact-meta">
                 <strong>Source Activity:</strong> Problem Set 2 |
-                <strong>Type of Work:</strong> Algorithm, Pseudocode, and Flowchart |
+                <strong>Type of Work:</strong> Algorithm and Flowchart |
                 <strong>Skills Shown:</strong> Conditional Logic, Decision-Making, and Algorithm Design
             </p>
 
@@ -145,49 +158,6 @@
                 </figcaption>
             </figure>
 
-            <h4>Evidence: Pseudocode</h4>
-            <pre><code>BEGIN
-    INPUT NAME
-    INPUT GWA
-    INPUT TCRED_UNITS
-    INPUT failing_count
-    INPUT has_violation
-
-    IF GWA &gt; 3.00 OR failing_count &gt; 0 THEN
-        standing = "Disqualified / Non-Graduating"
-        honor = "None"
-    ELSE
-        IF has_violation == TRUE THEN
-            IF GWA &lt;= 3.00 THEN
-                standing = "Regular Graduation"
-                honor = "None"
-            ENDIF
-        ELSE
-            IF GWA &gt;= 1.00 AND GWA &lt;= 1.20 THEN
-                standing = "Graduating"
-                honor = "Summa Cum Laude"
-            ELSE IF GWA &gt;= 1.21 AND GWA &lt;= 1.45 THEN
-                standing = "Graduating"
-                honor = "Magna Cum Laude"
-            ELSE IF GWA &gt;= 1.46 AND GWA &lt;= 1.75 THEN
-                standing = "Graduating"
-                honor = "Cum Laude"
-            ELSE IF GWA &gt;= 1.76 AND GWA &lt;= 2.00 THEN
-                standing = "Academic Distinction"
-                honor = "None"
-            ELSE IF GWA &gt;= 2.01 AND GWA &lt;= 3.00 THEN
-                standing = "Regular Graduation"
-                honor = "None"
-            ENDIF
-        ENDIF
-    ENDIF
-
-    DISPLAY NAME
-    DISPLAY GWA
-    DISPLAY standing
-    DISPLAY honor
-END</code></pre>
-
             <h4>What I Did</h4>
             <p>
                 I developed an algorithm that evaluates a student's academic
@@ -210,7 +180,7 @@ END</code></pre>
     <section class="project-group" id="systems-cli">
         <h2>Systems CLI</h2>
 
-        <article class="card">
+        <article class="card" id="git-version-control">
             <h3>3. Git Version Control and Command-Line Operations</h3>
 
             <p class="artifact-meta">
@@ -253,7 +223,7 @@ git log --oneline</code></pre>
             </p>
         </article>
 
-        <article class="card">
+        <article class="card" id="number-conversion">
             <h3>4. Number System Conversion Using Python</h3>
 
             <p class="artifact-meta">
@@ -337,7 +307,7 @@ Hexadecimal: 19</code></pre>
     <section class="project-group" id="networking-security">
         <h2>Networking and Security</h2>
 
-        <article class="card">
+        <article class="card" id="password-checker">
             <h3>5. Basic Password Strength Checker Using Python</h3>
 
             <p class="artifact-meta">
@@ -405,7 +375,7 @@ Result: Meets the basic checks</code></pre>
             </p>
         </article>
 
-        <article class="card">
+        <article class="card" id="phishing-awareness">
             <h3>6. Phishing Awareness and Email Security</h3>
 
             <p class="artifact-meta">
